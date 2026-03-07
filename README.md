@@ -795,5 +795,7 @@ for idx in pulgar_indices:
     landmark = hand_landmarks[idx]
     x, y = int(landmark.x * ancho), int(landmark.y * altura)
     cv2.circle(imagen, (x, y), 12, (0, 255, 0), -1)
+
+```
   
 ![dedo](https://github.com/user-attachments/assets/b716d068-86a9-4a21-89e1-7bab45af0841)
